@@ -1,0 +1,5 @@
+auth/
+config.env
+config-test.env
+run-test.sh
+logs/cron.log

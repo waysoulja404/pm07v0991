@@ -1,0 +1,19 @@
+        db        
+------------------
+ pm07_v09_restore
+(1 row)
+
+   tbl    | row_count | id_sum | amount_sum 
+----------+-----------+--------+------------
+ tours    |         4 |     10 |     100.00
+ clients  |         4 |     10 |     100.00
+ bookings |         4 |     10 |     100.00
+(3 rows)
+
+   tbl    | id |    name    | amount 
+----------+----+------------+--------
+ tours    |  1 | tours 1    |  10.00
+ clients  |  1 | clients 1  |  10.00
+ bookings |  1 | bookings 1 |  10.00
+(3 rows)
+
